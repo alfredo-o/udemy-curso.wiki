@@ -1,1 +1,0 @@
-Alfredo Armendáriz, 2019.
